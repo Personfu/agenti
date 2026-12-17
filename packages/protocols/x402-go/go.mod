@@ -6,7 +6,7 @@ require (
 	github.com/ethereum/go-ethereum v1.16.5
 	github.com/gagliardetto/solana-go v1.14.0
 	github.com/gin-gonic/gin v1.10.0
-	github.com/go-chi/chi/v5 v5.2.3
+	github.com/go-chi/chi/v5 v5.4.0
 	github.com/mark3labs/mcp-go v0.42.0
 	github.com/pocketbase/pocketbase v0.31.0
 	github.com/tyler-smith/go-bip32 v1.0.0
