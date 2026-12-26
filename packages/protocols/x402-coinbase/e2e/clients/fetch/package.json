@@ -19,7 +19,7 @@
     "@x402/fetch": "workspace:*",
     "@x402/stellar": "workspace:*",
     "@x402/svm": "workspace:*",
-    "axios": "^1.7.9",
+    "axios": "^1.22.0",
     "dotenv": "^16.4.7",
     "viem": "^2.21.26"
   },
